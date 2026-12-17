@@ -207,13 +207,47 @@ button:focus-visible,
   }
 
   button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    padding: 0;
     background-color: var(--color-primary);
     border-radius: 6px;
-    padding: 0 0.65rem;
     transition: background-color var(--transition);
 
     &:hover {
       background-color: var(--color-primary-hover);
+    }
+  }
+
+  .navicon {
+    display: block;
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+
+    &:before,
+    &:after {
+      width: 20px;
+      height: 2px;
+      border-radius: 2px;
+    }
+
+    &:before {
+      top: -6px;
+    }
+
+    &:after {
+      bottom: -6px;
+    }
+  }
+
+  .close .navicon {
+    &:before,
+    &:after {
+      top: 0;
+      width: 20px;
     }
   }
 
@@ -920,7 +954,9 @@ mjx-container[display="true"] {
 }
 
 .page__related {
-  width: 100%;
+  float: none;
+  width: auto;
+  clear: both;
 
   .grid__wrapper {
     display: grid;
