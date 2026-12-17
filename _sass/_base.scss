@@ -137,18 +137,11 @@ a > code,
 li > code,
 figcaption > code,
 td > code {
-  padding-top: 0.1rem;
-  padding-bottom: 0.1rem;
-  font-size: $type-size-6;
+  padding: 0.12em 0.38em;
+  font-size: 0.85em;
   background: $code-background-color;
   border: 1px solid $lighter-gray;
   border-radius: $border-radius;
-  box-shadow: $box-shadow;
-
-  &:before, &:after {
-    letter-spacing: -0.2em;
-    content: "\00a0"; /* non-breaking space*/
-  }
 }
 
 /* horizontal rule */
@@ -306,10 +299,14 @@ nav {
 }
 
 /*
-   Global animation transition
+   Interactive element transitions
    ========================================================================== */
 
-b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a, tr, td, form button, input[type="submit"], .btn, .highlight, .archive__item-teaser {
+a,
+button,
+input[type="submit"],
+.btn,
+.archive__item-teaser {
   -webkit-transition: $global-transition;
   transition: $global-transition;
 }

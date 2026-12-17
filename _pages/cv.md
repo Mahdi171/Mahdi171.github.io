@@ -10,32 +10,6 @@ redirect_from:
 
 {% include base_path %}
 
-<style>
-.cv-download {
-  display: inline-flex;
-  align-items: center;
-  gap: .45em;
-  background: #52adc8;
-  color: #fff !important;
-  font-weight: 600;
-  font-size: .9em;
-  padding: .45em 1.1em;
-  border-radius: 4px;
-  text-decoration: none !important;
-  margin-bottom: 1.6em;
-}
-.cv-download:hover { background: #3d8fa8; color: #fff !important; }
-.award { color: #d4730a; font-weight: bold; }
-.events-table { width: 100%; border-collapse: collapse; font-size: .92em; margin-top: .5em; }
-.events-table td { padding: .28em .4em; vertical-align: top; border: none; }
-.events-table td:first-child {
-  white-space: nowrap;
-  color: #777;
-  width: 9.5em;
-  padding-right: 1em;
-}
-</style>
-
 <a class="cv-download" href="{{ '/files/CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">&#8681; Download PDF</a>
 
 ## Current Position

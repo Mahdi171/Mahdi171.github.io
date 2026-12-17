@@ -2,17 +2,58 @@
    PRINT STYLES
    ========================================================================== */
 
-/*
-   Hide the following elements on print
-   ========================================================================== */
-
 @media print {
   .masthead,
+  .sidebar,
   .toc,
   .page__share,
   .page__related,
+  .pagination,
   .ads,
-  .page__footer {
-    display: none;
+  .page__footer,
+  .cv-download,
+  .code-copy-btn,
+  .screen-reader-shortcut {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+    font-size: 11pt;
+  }
+
+  #main {
+    margin-top: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .page,
+  .archive {
+    width: 100% !important;
+    float: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .archive__item {
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0.5rem 0 !important;
+    break-inside: avoid;
+  }
+
+  a {
+    color: #000 !important;
+    text-decoration: underline !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: #000 !important;
+    break-after: avoid;
   }
 }
