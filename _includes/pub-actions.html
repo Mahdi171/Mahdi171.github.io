@@ -1,0 +1,30 @@
+{% assign item = include.item %}
+{% assign bib_id = "bib-" | append: item.permalink | slugify %}
+{% if item.paperurl or item.slides or item.code or item.video or item.bibtex %}
+<div class="pub-actions">
+  {% if item.paperurl %}
+    <a class="pub-pill pub-pill--primary" href="{{ item.paperurl }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+  {% endif %}
+  {% if item.slides %}
+    <a class="pub-pill" href="{{ item.slides | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-desktop" aria-hidden="true"></i> Slides</a>
+  {% endif %}
+  {% if item.code %}
+    <a class="pub-pill" href="{{ item.code }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+  {% endif %}
+  {% if item.video %}
+    <a class="pub-pill" href="{{ item.video }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-play-circle" aria-hidden="true"></i> Video</a>
+  {% endif %}
+  {% if item.bibtex %}
+    <button type="button" class="pub-pill pub-pill--bib" data-bib-toggle="{{ bib_id }}" aria-expanded="false" aria-controls="{{ bib_id }}"><i class="fas fa-quote-right" aria-hidden="true"></i> BibTeX</button>
+  {% endif %}
+</div>
+{% if item.bibtex %}
+<div id="{{ bib_id }}" class="pub-bibtex" hidden>
+  <div class="pub-bibtex__bar">
+    <span class="pub-bibtex__label">BibTeX</span>
+    <button type="button" class="pub-bibtex__copy" data-copy-bib="{{ bib_id }}" aria-label="Copy BibTeX citation">Copy</button>
+  </div>
+  <pre><code>{{ item.bibtex | strip | escape }}</code></pre>
+</div>
+{% endif %}
+{% endif %}

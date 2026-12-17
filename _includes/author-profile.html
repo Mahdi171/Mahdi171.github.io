@@ -33,7 +33,7 @@
         <li><a href="{{ author.uri }}" target="_blank" rel="noopener noreferrer" itemprop="url"><i class="fas fa-fw fa-link" aria-hidden="true"></i><span class="author__url-text">{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</span></a></li>
       {% endif %}
       {% if author.email %}
-        <li><a href="mailto:{{ author.email }}" itemprop="email"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i><span class="author__url-text">{{ author.email_label | default: "Email" }}</span></a></li>
+        <li class="author__email-item"><a href="mailto:{{ author.email }}" itemprop="email"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i><span class="author__url-text">{{ author.email_label | default: "Email" }}</span></a><span role="button" tabindex="0" class="copy-email-btn" data-copy-email="{{ author.email }}" aria-label="Copy email address" title="Copy email address"><i class="fas fa-copy" aria-hidden="true"></i></span></li>
       {% endif %}
       {% if author.googlescholar %}
         <li><a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i><span class="author__url-text">Google Scholar</span></a></li>

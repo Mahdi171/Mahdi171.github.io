@@ -12,7 +12,7 @@
   {% assign title = post.title %}
 {% endif %}
 
-<div class="{{ include.type | default: "list" }}__item">
+<div class="{{ include.type | default: "list" }}__item"{% if post.topics %} data-topics="{{ post.topics | join: '|' }}"{% endif %}>
   <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
     {% if include.type == "grid" and teaser %}
       <div class="archive__item-teaser">
@@ -20,9 +20,20 @@
           {% if teaser contains "://" %}
             "{{ teaser }}"
           {% else %}
-            "{{ teaser | prepend: "/images/" | prepend: base_path }}"
+            "{{ teaser | prepend: "/images/" | relative_url }}"
           {% endif %}
           alt="">
+      </div>
+    {% endif %}
+
+    {% if post.collection == 'publications' and post.venue_short %}
+      <div class="archive__item-badges">
+        <span class="venue-badge">{{ post.venue_short }}</span>
+        {% if post.topics %}
+          {% for topic in post.topics %}
+            <span class="topic-badge">{{ topic }}</span>
+          {% endfor %}
+        {% endif %}
       </div>
     {% endif %}
 
@@ -33,31 +44,45 @@
         <a href="{{ post.url | relative_url }}" rel="permalink">{{ title }}</a>
       {% endif %}
     </h2>
-    
+
+    {% if post.collection == 'publications' and post.authors %}
+      <p class="pub-authors">{{ post.authors | replace: "Mahdi Sedaghat", "<strong>Mahdi Sedaghat</strong>" }}</p>
+    {% endif %}
+
     {% if post.read_time %}
       <p class="page__meta"><i class="fas fa-fw fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
 
-        {% if post.collection == 'teaching' %}
-          <p class="archive__item-venue">{{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
-        {% elsif post.collection == 'publications' %}
-          <p class="archive__item-venue">Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
-        {% elsif post.date %}
-         <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
-        {% endif %}
+    {% if post.collection == 'teaching' %}
+      <p class="archive__item-venue">{{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
+    {% elsif post.collection == 'publications' %}
+      <p class="archive__item-venue">Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
+    {% elsif post.date %}
+      <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
+    {% endif %}
+
+    {% if post.collection == 'posts' and post.topics and include.type != "grid" %}
+      <div class="archive__item-badges archive__item-badges--post">
+        {% for topic in post.topics %}
+          <span class="topic-badge">{{ topic }}</span>
+        {% endfor %}
+      </div>
+    {% endif %}
 
     {% if post.excerpt and site.read_more != 'enabled' %}
-    <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>
+      <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>
     {% elsif post.excerpt and site.read_more == 'enabled' %}
-    <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }} <strong><a href="{{ post.url | relative_url }}" rel="permalink">Read more</a></strong></p>
+      <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }} <strong><a href="{{ post.url | relative_url }}" rel="permalink">Read more</a></strong></p>
     {% endif %}
-    
-    {% if post.citation and post.paperurl %}
+
+    {% if post.collection == 'publications' %}
+      {% include pub-actions.html item=post %}
+    {% elsif post.citation and post.paperurl %}
       <p>Recommended citation: {{ post.citation }} <a href="{{ post.paperurl }}"><u>{{ post.paperurl }}</u></a></p>
     {% elsif post.citation %}
-      <p>Recommended citation: {{ post.citation }} </p>
+      <p>Recommended citation: {{ post.citation }}</p>
     {% elsif post.paperurl %}
-      <p>Download <a href=" {{ post.paperurl }} "><u>here</u></a></p>
+      <p>Download <a href="{{ post.paperurl }}"><u>here</u></a></p>
     {% endif %}
 
   </article>

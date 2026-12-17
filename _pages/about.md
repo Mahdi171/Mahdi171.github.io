@@ -68,6 +68,97 @@ News
 
 </details>
 
+Selected Publications
+------
+{% assign selected_pubs = site.publications | where: "selected", true | reverse %}
+<div class="selected-pubs">
+{% for pub in selected_pubs %}
+  <article class="selected-pub">
+    <div class="selected-pub__header">
+      {% if pub.venue_short %}<span class="venue-badge">{{ pub.venue_short }}</span>{% endif %}
+      <h3 class="selected-pub__title"><a href="{{ pub.url | relative_url }}">{{ pub.title }}</a></h3>
+    </div>
+    {% if pub.authors %}<p class="pub-authors">{{ pub.authors | replace: "Mahdi Sedaghat", "<strong>Mahdi Sedaghat</strong>" }}</p>{% endif %}
+    {% include pub-actions.html item=pub %}
+  </article>
+{% endfor %}
+</div>
+<p class="section-more"><a href="{{ '/publications/' | relative_url }}">View all {{ site.publications.size }} publications &rarr;</a></p>
+
+Tools &amp; Open Source
+------
+<div class="projects-grid">
+  <article class="project-card">
+    <div class="project-card__top">
+      <h3 class="project-card__title"><a href="https://github.com/MystenLabs/mysten-mldsa-native-rs" target="_blank" rel="noopener noreferrer">mysten-mldsa-native-rs</a></h3>
+      <span class="project-lang">C · Rust</span>
+    </div>
+    <p class="project-card__desc">Rust wrapper for <code>mldsa-native</code> powering post-quantum ML-DSA-65 signatures on Sui.</p>
+    <div class="project-card__links">
+      <a href="https://github.com/MystenLabs/mysten-mldsa-native-rs" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.sui.io/post-quantum" target="_blank" rel="noopener noreferrer">Sui Post-Quantum</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-card__top">
+      <h3 class="project-card__title"><a href="https://github.com/MystenLabs/fastcrypto/tree/main/fastcrypto-pq" target="_blank" rel="noopener noreferrer">fastcrypto-pq</a></h3>
+      <span class="project-lang">Rust</span>
+    </div>
+    <p class="project-card__desc">Post-quantum cryptography trait and primitives inside Mysten Labs' <code>fastcrypto</code> library.</p>
+    <div class="project-card__links">
+      <a href="https://github.com/MystenLabs/fastcrypto/tree/main/fastcrypto-pq" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-card__top">
+      <h3 class="project-card__title"><a href="https://github.com/SoundnessLabs/pqchain" target="_blank" rel="noopener noreferrer">PQChain</a></h3>
+      <span class="project-lang">C++ · Rust</span>
+    </div>
+    <p class="project-card__desc">Backward-compatible ZK-based post-quantum migration for EdDSA blockchains without address changes.</p>
+    <div class="project-card__links">
+      <a href="https://github.com/SoundnessLabs/pqchain" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="{{ '/posts/2026/02/pqchain/' | relative_url }}">Overview</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-card__top">
+      <h3 class="project-card__title"><a href="https://proximity.sedaghat.xyz/" target="_blank" rel="noopener noreferrer">Proximity Gap Visualizer</a></h3>
+      <span class="project-lang">Interactive Tool</span>
+    </div>
+    <p class="project-card__desc">Interactive web visualizer for comparing recent proximity gap bounds in hash-based proof systems.</p>
+    <div class="project-card__links">
+      <a href="https://proximity.sedaghat.xyz/" target="_blank" rel="noopener noreferrer">Launch Tool</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-card__top">
+      <h3 class="project-card__title"><a href="https://github.com/SoundnessLabs/longfellow-zk-hiddenpk" target="_blank" rel="noopener noreferrer">Longfellow-zk-hiddenpk</a></h3>
+      <span class="project-lang">C++ · Rust</span>
+    </div>
+    <p class="project-card__desc">Post-quantum wallet upgrade in one transaction using zero-knowledge proofs with a hidden public key.</p>
+    <div class="project-card__links">
+      <a href="https://github.com/SoundnessLabs/longfellow-zk-hiddenpk" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://ethresear.ch/t/upgrade-any-ethereum-wallet-to-post-quantum-security-in-one-transaction-using-zk-proofs-with-a-hidden-public-key/24754" target="_blank" rel="noopener noreferrer">ethresear.ch</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-card__top">
+      <h3 class="project-card__title"><a href="https://github.com/SoundnessLabs/sp1-sui" target="_blank" rel="noopener noreferrer">SP1 Verifier on Sui</a></h3>
+      <span class="project-lang">Rust · Move</span>
+    </div>
+    <p class="project-card__desc">Open-source SP1 Groth16 SNARK proof verifier integrating Succinct's zkVM with Sui.</p>
+    <div class="project-card__links">
+      <a href="https://github.com/SoundnessLabs/sp1-sui" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="{{ '/posts/2025/02/sp1soundnesssui/' | relative_url }}">Walkthrough</a>
+    </div>
+  </article>
+</div>
+
 Upcoming Events
 ------
 - resting a bit...
