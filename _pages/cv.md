@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "CV"
+description: "Curriculum Vitae of Mahdi Sedaghat — education, awards, academic services, research visits, and events."
 permalink: /cv/
 author_profile: true
 redirect_from:
