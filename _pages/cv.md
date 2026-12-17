@@ -14,13 +14,14 @@ redirect_from:
 
 ## Current Position
 
-**Applied Cryptographer** — [Mysten Labs](https://mystenlabs.com/) (2026–present)
+**Applied Cryptographer** — [Mysten Labs](https://mystenlabs.com/) (June 2026 – present)
 
 Research focus: cryptographic protocols, zero-knowledge proofs, post-quantum cryptography, and privacy-preserving authentication.
 
 ## Past Positions
 
 * **Postdoctoral Researcher** — [COSIC](https://www.esat.kuleuven.be/cosic/), KU Leuven, Leuven, Belgium (2024 – Dec 31, 2026)
+* **Co-Founder & Director** — [Soundness Labs](https://x.com/SoundnessLabs) (Jan 2025 – June 2026)
 
 ## Education
 
