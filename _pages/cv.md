@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "CV"
-description: "Curriculum Vitae of Mahdi Sedaghat — education, awards, academic services, research visits, and events."
+description: "Curriculum Vitae of Mahdi Sedaghat — positions, education, awards, academic services, and research visits."
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -63,41 +63,3 @@ A full and up-to-date list is available on [Google Scholar](https://scholar.goog
 ## Programming
 
 Python · Rust · Solidity · Move
-
-## Past Events
-
-<table class="events-table"><tbody>
-<tr><td>2026-07-02/03</td><td>Talk at <a href="https://blockchain.salon.net.cit.tum.de/#4th-edition-of-the-tum-blockchaincybersecurity-salon">4th TUM Blockchain &amp; Cybersecurity Salon</a></td></tr>
-<tr><td>2026-05-07</td><td>Talk at <a href="https://www.zksummit.com/">zkSummit</a>, Rome, Italy</td></tr>
-<tr><td>2026-04-19/24</td><td><a href="https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/26171">Privacy-Preserving Authentication Dagstuhl Seminar</a>, Germany</td></tr>
-<tr><td>2026-03-01/07</td><td>Financial Crypto 2026</td></tr>
-<tr><td>2026-01-30</td><td><a href="https://www.esat.kuleuven.be/cosic/events/pqcsa-workshop-pqc-migration/program/">PQCSA Workshop</a>, Brussels</td></tr>
-<tr><td>2025-09-11/12</td><td><a href="https://www.esat.kuleuven.be/cosic/events/standardization-pqc-fundamentals/">ENISA &amp; PQCSA</a>, Athens, Greece</td></tr>
-<tr><td>2025-05-24/06-21</td><td>Research visit — <a href="https://research.unsw.edu.au/people/associate-professor-sushmita-ruj">Prof. Sushmita Ruj</a>, UNSW, Sydney</td></tr>
-<tr><td>2025-05-18/23</td><td>Research visit — <a href="https://sites.google.com/site/jhsbhs/">Prof. Jae Hong Seo</a>, Hanyang University, Seoul</td></tr>
-<tr><td>2025-05-02/09</td><td><a href="https://eurocrypt.iacr.org/2025/">Eurocrypt 2025</a>, Madrid, Spain</td></tr>
-<tr><td>2025-04-30/05-02</td><td><a href="https://sui.io/basecamp">Sui Basecamp</a>, Dubai, UAE</td></tr>
-<tr><td>2025-04-28</td><td><a href="https://lu.ma/w71w962w">EthBelgium</a> — presented zkApps, Leuven</td></tr>
-<tr><td>2025-03-25/28</td><td><a href="https://rwc.iacr.org/2025/">RWC 2025</a>, Sofia, Bulgaria</td></tr>
-<tr><td>2025-03-23/25</td><td><a href="https://zkproof.org/events/zkproof-7-sofia/">zkProof 7</a>, Sofia, Bulgaria</td></tr>
-<tr><td>2025-03-17</td><td>Presented zkLogin at <a href="https://o1labs.notion.site/crypto-reading-group">o1labs seminar</a> (online)</td></tr>
-<tr><td>2024-11-14</td><td><a href="https://cybersecurity-bites.be/industry-day-2024/">Cybersecurity Industry Day</a>, Mechelen — talk in "Blockchain for all" breakout. <a href="/talks/2024-11-14">Slides</a></td></tr>
-<tr><td>2024-10-07/09</td><td><a href="https://www.zksummit.com/">zkSummit 12</a>, Lisbon</td></tr>
-<tr><td>2024-09-02/06</td><td><a href="https://www.icms.org.uk/ZeroKnowledgeProofs">Foundations and Applications of Zero-Knowledge Proofs</a>, Edinburgh</td></tr>
-<tr><td>2024-08-05/09</td><td><a href="https://www.sbc-conference.com/">SBC '24</a>, New York — incl. Starkware Summit &amp; Bass</td></tr>
-<tr><td>2024-07-15/20</td><td>PETS 2024, Bristol</td></tr>
-<tr><td>2024-07-08/11</td><td>EthCC 2024, Brussels</td></tr>
-<tr><td>2024-07-01/04</td><td><a href="https://www.esat.kuleuven.be/cosic/events/cosic-course/">COSIC Course</a>, Leuven</td></tr>
-<tr><td>2024-06-03/07</td><td>Research visit — <a href="https://people.inf.ethz.ch/dhofheinz/">Dennis Hofheinz</a>, ETH Zurich</td></tr>
-<tr><td>2024-05-24/30</td><td>Eurocrypt 2024, Zurich</td></tr>
-<tr><td>2024-05-15</td><td>Successfully passed private PhD defense</td></tr>
-<tr><td>2023-12-12/16</td><td>Research visit — <a href="https://staff.ie.cuhk.edu.hk/~smchow/index.htm">Sherman S. M. Chow</a>, CUHK, Hong Kong</td></tr>
-<tr><td>2023-12-04/08</td><td>Asiacrypt 2023, Guangzhou</td></tr>
-<tr><td>2023-10-01/06</td><td>Mysten offsite, Paris</td></tr>
-<tr><td>2023-04-23/27</td><td>Eurocrypt 2023, Lyon</td></tr>
-<tr><td>2023-02-26/04-01</td><td>Research visit — <a href="https://homepages.inf.ed.ac.uk/mkohlwei/">Markulf Kohlweiss</a>, ZK Labs, Edinburgh</td></tr>
-<tr><td>2022-09-12/16</td><td>Crypt@b-it 2022, Bonn, Germany</td></tr>
-<tr><td>2022-05-30/06-03</td><td>Eurocrypt 2022, Trondheim, Norway</td></tr>
-<tr><td>2022-04-13/15</td><td>RWC 2022, Amsterdam</td></tr>
-<tr><td>2021-10-17/21</td><td>Eurocrypt 2021, Zagreb</td></tr>
-</tbody></table>

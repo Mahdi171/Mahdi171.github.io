@@ -905,59 +905,6 @@ mjx-container[display="true"] {
   font-weight: 700;
 }
 
-.events-table {
-  width: 100%;
-  border-collapse: collapse;
-  border: 0;
-  font-size: 0.92rem;
-  margin-top: 0.5rem;
-
-  td {
-    padding: 0.45rem 0.5rem;
-    vertical-align: top;
-    border: 0;
-    border-bottom: 1px solid var(--color-border);
-    color: var(--color-text-secondary);
-  }
-
-  tr:last-child td {
-    border-bottom: 0;
-  }
-
-  td:first-child {
-    white-space: nowrap;
-    font-variant-numeric: tabular-nums;
-    color: var(--color-text-muted);
-    width: 10.5em;
-    padding-left: 0;
-    padding-right: 1rem;
-  }
-
-  @media (max-width: 600px) {
-    tr {
-      display: block;
-      padding: 0.55rem 0;
-      border-bottom: 1px solid var(--color-border);
-    }
-
-    tr:last-child {
-      border-bottom: 0;
-    }
-
-    td {
-      display: block;
-      padding: 0.1rem 0;
-      border-bottom: 0;
-    }
-
-    td:first-child {
-      width: auto;
-      font-size: 0.8rem;
-      padding-right: 0;
-    }
-  }
-}
-
 // ============================================================
 // BUTTONS, TAXONOMY, PAGINATION, RELATED POSTS
 // ============================================================
