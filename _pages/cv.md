@@ -14,9 +14,13 @@ redirect_from:
 
 ## Current Position
 
-**Postdoctoral Researcher** — [COSIC](https://www.esat.kuleuven.be/cosic/), KU Leuven, Leuven, Belgium (2024–present)
+**Applied Cryptographer** — [Mysten Labs](https://mystenlabs.com/) (2026–present)
 
 Research focus: cryptographic protocols, zero-knowledge proofs, post-quantum cryptography, and privacy-preserving authentication.
+
+## Past Positions
+
+* **Postdoctoral Researcher** — [COSIC](https://www.esat.kuleuven.be/cosic/), KU Leuven, Leuven, Belgium (2024 – Dec 31, 2026)
 
 ## Education
 
@@ -36,7 +40,7 @@ A full and up-to-date list is available on [Google Scholar](https://scholar.goog
 
 ## Services
 
-**Program Committee member:** [ACM CCS 2026](https://www.sigsac.org/ccs/CCS2026/), [PrivCrypt 2025](https://privcryptworkshop.github.io/), [ISC 2025](https://isc25.skku.edu/)
+**Program Committee member:** [Financial Crypto 2027](https://fc27.ifca.ai/), [ACM CCS 2026](https://www.sigsac.org/ccs/CCS2026/), [PrivCrypt 2025](https://privcryptworkshop.github.io/), [ISC 2025](https://isc25.skku.edu/)
 
 **Reviewer:** PETS 2025 · AC 2024 · CANS 2024 · CRYPTO 2024 · PKC 2024 · IEEE TDSC 2024 · LatinCrypt 2023 · ACM CCS 2023 · IEEE TDSC 2023 · IEEE TIFS 2022 · EC 2022 · AC 2020 · TCC 2019 · ISCISC 2018
 
