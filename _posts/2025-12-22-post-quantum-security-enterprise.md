@@ -3,7 +3,9 @@ title: 'Post-Quantum Security and Blockchains: The Missing Enterprise Perspectiv
 date: 2025-12-22
 permalink: /posts/2025/12/post-quantum-security-enterprise/
 author: 'Soundness Team'
-excerpt: 'TLDR; Most discussions about quantum computing and blockchains start with a technical question: When will quantum computers actually break today’s cryptography?'
+excerpt: 'Most discussions about quantum computing and blockchains start with a technical timeline, but institutional adoption is driven by regulatory deadlines, audit requirements, and liability pressures today.'
+topics:
+  - Post-Quantum
 redirect_from:
   - /blog/post-quantum-security-enterprise/
 ---

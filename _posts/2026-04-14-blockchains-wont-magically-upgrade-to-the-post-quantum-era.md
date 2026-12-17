@@ -3,7 +3,9 @@ title: 'Blockchains Won’t Magically Upgrade to the Post-Quantum Era'
 date: 2026-04-14
 permalink: /posts/2026/04/blockchains-wont-magically-upgrade-to-the-post-quantum-era/
 author: 'Soundness team'
-excerpt: 'We are facing exciting times, both stressful and intellectually interesting. If you followed Twitter the last few weeks, you might have noticed that different influential actors are pulling the post-q'
+excerpt: 'Why migrating blockchains to post-quantum security is harder than Y2K, and a practical mental model drawn from conversations with chains, wallets, custodians, and researchers.'
+topics:
+  - Post-Quantum
 redirect_from:
   - /blog/blockchains-wont-magically-upgrade-to-the-post-quantum-era/
 ---

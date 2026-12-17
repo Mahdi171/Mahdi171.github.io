@@ -3,7 +3,10 @@ title: 'MPC wallets: the post-quantum migration'
 date: 2026-03-20
 permalink: /posts/2026/03/mpc-wallets-the-post-quantum-migration/
 author: 'Soundness team'
-excerpt: 'Multi-party computation changed the security model for institutional custody. The core promise is distribution of trust: no single server, no single employee, no single cloud region holds enough to si'
+excerpt: 'Multi-party computation distributes signing secrets across co-signers, but quantum computers attack exposed on-chain public keys directly — here is what that means for institutional custody.'
+topics:
+  - Post-Quantum
+  - Threshold Signatures
 redirect_from:
   - /blog/mpc-wallets-the-post-quantum-migration/
 ---

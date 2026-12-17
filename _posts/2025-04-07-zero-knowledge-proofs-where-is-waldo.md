@@ -3,7 +3,9 @@ title: 'Zero-Knowledge Proofs'
 date: 2025-04-07
 permalink: /posts/2025/04/zero-knowledge-proofs-where-is-waldo/
 author: 'Soundness Team'
-excerpt: 'In this article, we’re starting a journey into the world of zero-knowledge proofs (ZKPs)—one of the most exciting and powerful cryptographic tools in shaping the Sound Internet. As this is the bockbon'
+excerpt: 'A gentle, intuitive introduction to zero-knowledge proofs (ZKPs) using Where’s Waldo, covering completeness, soundness, and zero-knowledge.'
+topics:
+  - Zero-Knowledge
 redirect_from:
   - /blog/zero-knowledge-proofs-where-is-waldo/
 ---

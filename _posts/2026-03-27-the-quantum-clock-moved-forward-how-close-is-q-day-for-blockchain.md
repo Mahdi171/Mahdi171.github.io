@@ -3,7 +3,9 @@ title: 'The Quantum Clock Moved Forward: How Close is ''Q-Day'' for Blockchain?'
 date: 2026-03-27
 permalink: /posts/2026/03/the-quantum-clock-moved-forward-how-close-is-q-day-for-blockchain/
 author: 'Soundness Team'
-excerpt: 'Three research and industry developments landed between February and late March 2026. None of them announced that quantum computers had broken blockchain cryptography. Though taken together, they mark'
+excerpt: 'Three research and industry developments between February and March 2026 — sharper elliptic-curve qubit estimates, RSA reductions, and Google’s 2029 readiness target — mark a turning point for blockchains.'
+topics:
+  - Post-Quantum
 redirect_from:
   - /blog/the-quantum-clock-moved-forward-how-close-is-q-day-for-blockchain/
 ---

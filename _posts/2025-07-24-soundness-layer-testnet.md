@@ -4,6 +4,8 @@ date: 2025-07-24
 permalink: /posts/2025/07/soundness-layer-testnet/
 author: 'Soundness Team'
 excerpt: 'Play games. Prove wins. Join us to build a Sound Internet, the future of a verifiable one.'
+topics:
+  - Zero-Knowledge
 redirect_from:
   - /blog/soundness-layer-testnet/
 ---

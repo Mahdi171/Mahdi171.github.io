@@ -3,7 +3,9 @@ title: 'SP1 Verifier on Sui'
 date: 2025-02-19
 permalink: /posts/2025/02/sp1soundnesssui/
 author: 'Soundness Team'
-excerpt: 'In collaboration with Sui Foundation and Succinct Labs, Soundness Labs is bringing SP1 proofs to the Sui Ecosystem. This integration makes it easier than ever for developers to build zkApps without de'
+excerpt: 'In collaboration with Sui Foundation and Succinct Labs, Soundness Labs is bringing SP1 proofs to the Sui Ecosystem, making it easier for developers to build zkApps without deep cryptography expertise.'
+topics:
+  - Zero-Knowledge
 redirect_from:
   - /blog/sp1soundnesssui/
 ---
@@ -324,7 +326,7 @@ Note that with a GPU prover and efficient memory handling, SP1 proof market can 
 
 ## Next Steps & Future Vision
 
-### ** Why This Matters for Developers**
+### Why This Matters for Developers
 
 Developing zkApps has traditionally been **complex** and **resource-intensive**, requiring deep expertise in cryptography and circuit design. **SP1 zkVM** changes that by allowing developers to write regular Rust code instead of designing custom circuits. This means:
 
@@ -336,7 +338,7 @@ Developing zkApps has traditionally been **complex** and **resource-intensive**,
 
 With **SP1 now integrated into Sui**, developers can build zkApps on a **high-performance, scalable** blockchain with native zk verification support.
 
-### ** How to Get Started**
+### How to Get Started
 
 Developers looking to integrate SP1 proofs into their Sui applications can follow these steps:
 
@@ -350,7 +352,7 @@ Developers looking to integrate SP1 proofs into their Sui applications can follo
 
  **Explore Examples**: Check out the sample in our [GitHub repo](https://github.com/soundnesslabs/sp1-sui)
 
-### ** Next Steps & Future Vision**
+### Next Steps & Future Vision
 
 This is just the beginning. Soundness Labs, Sui, and Succinct Labs are working on:
 
@@ -362,7 +364,7 @@ This is just the beginning. Soundness Labs, Sui, and Succinct Labs are working o
 
 Our vision is to make **zkApps as easy to build as smart contracts**—giving developers the power of zk proofs without the complexity.
 
-### ** Get Involved**
+### Get Involved
 
 At Soundness labs, we are excited to bring **SP1 zkVM** to **Sui**, and we would love to hear your feedback!
 

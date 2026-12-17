@@ -3,7 +3,10 @@ title: 'Coinbase’s Quantum Report and the Only PQ Strategy Already Deployed at
 date: 2026-04-29
 permalink: /posts/2026/04/coinbases-quantum-report-and-the-only-pq-strategy-already-deployed-at-soundness/
 author: 'Soundness team'
-excerpt: 'Recently, [Coinbase](https://www.coinbase.com/)’s Independent Advisory Board on Quantum Computing and Blockchain published its first position paper on post-quantum migration stra'
+excerpt: 'A breakdown of the Coinbase Independent Advisory Board position paper on post-quantum blockchain migration, why hash-derived seed proofs scored across all four properties, and our move from Ligetron to WHIR.'
+topics:
+  - Post-Quantum
+  - Zero-Knowledge
 redirect_from:
   - /blog/coinbases-quantum-report-and-the-only-pq-strategy-already-deployed-at-soundness/
 ---
