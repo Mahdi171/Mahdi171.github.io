@@ -1,5 +1,6 @@
 ---
 layout: archive
+title: "CV"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -34,7 +35,7 @@ redirect_from:
 }
 </style>
 
-<a class="cv-download" href="{{ base_path }}/files/CV.pdf" target="_blank">&#8681; Download PDF</a>
+<a class="cv-download" href="{{ '/files/CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">&#8681; Download PDF</a>
 
 ## Current Position
 
@@ -101,7 +102,7 @@ Python · Rust · Solidity · Move
 <tr><td>2025-03-25/28</td><td><a href="https://rwc.iacr.org/2025/">RWC 2025</a>, Sofia, Bulgaria</td></tr>
 <tr><td>2025-03-23/25</td><td><a href="https://zkproof.org/events/zkproof-7-sofia/">zkProof 7</a>, Sofia, Bulgaria</td></tr>
 <tr><td>2025-03-17</td><td>Presented zkLogin at <a href="https://o1labs.notion.site/crypto-reading-group">o1labs seminar</a> (online)</td></tr>
-<tr><td>2024-11-14</td><td><a href="https://cybersecurity-bites.be/industry-day-2024/">Cybersecurity Industry Day</a>, Mechelen — talk in "Blockchain for all" breakout. <a href="talks/2024-11-14">Slides</a></td></tr>
+<tr><td>2024-11-14</td><td><a href="https://cybersecurity-bites.be/industry-day-2024/">Cybersecurity Industry Day</a>, Mechelen — talk in "Blockchain for all" breakout. <a href="/talks/2024-11-14">Slides</a></td></tr>
 <tr><td>2024-10-07/09</td><td><a href="https://www.zksummit.com/">zkSummit 12</a>, Lisbon</td></tr>
 <tr><td>2024-09-02/06</td><td><a href="https://www.icms.org.uk/ZeroKnowledgeProofs">Foundations and Applications of Zero-Knowledge Proofs</a>, Edinburgh</td></tr>
 <tr><td>2024-08-05/09</td><td><a href="https://www.sbc-conference.com/">SBC '24</a>, New York — incl. Starkware Summit &amp; Bass</td></tr>

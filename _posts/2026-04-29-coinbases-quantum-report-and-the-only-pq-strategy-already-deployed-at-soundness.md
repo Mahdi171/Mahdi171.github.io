@@ -3,14 +3,14 @@ title: 'Coinbase’s Quantum Report and the Only PQ Strategy Already Deployed at
 date: 2026-04-29
 permalink: /posts/2026/04/coinbases-quantum-report-and-the-only-pq-strategy-already-deployed-at-soundness/
 author: 'Soundness team'
-excerpt: 'Recently, [Coinbase](https://www.coinbase.com/?utmsource=chatgpt.com)’s Independent Advisory Board on Quantum Computing and Blockchain published its first position paper on post-quantum migration stra'
+excerpt: 'Recently, [Coinbase](https://www.coinbase.com/)’s Independent Advisory Board on Quantum Computing and Blockchain published its first position paper on post-quantum migration stra'
 redirect_from:
   - /blog/coinbases-quantum-report-and-the-only-pq-strategy-already-deployed-at-soundness/
 ---
 
 > *These posts are mirrored from [Soundness](https://www.soundness.xyz/), an earlier project I built together with my co-founders.*
 
-Recently, [Coinbase](https://www.coinbase.com/?utm_source=chatgpt.com)’s Independent Advisory Board on Quantum Computing and Blockchain published its first position paper on post-quantum migration strategies for blockchain systems.
+Recently, [Coinbase](https://www.coinbase.com/)’s Independent Advisory Board on Quantum Computing and Blockchain published its first position paper on post-quantum migration strategies for blockchain systems.
 
 The board includes Dan Boneh, Justin Drake, Yehuda Lindell, Scott Aaronson, Sreeram Kannan, and Dahlia Malkhi.
 
@@ -21,7 +21,7 @@ In Section 4.3, the report evaluates four strategies for migrating execution-lay
 ![](/images/blog/coinbases-quantum-report-and-the-only-pq-strategy-already-deployed-at-soundness/7nK6mhhHj5HyvNjuFyzWsEfm0s.png)
 
 **Source paper:**
-[Quantum Computing and Blockchain Position Paper (PDF)](https://assets.ctfassets.net/sygt3q11s4a9/6EjYavuGdtJDYCqaJrASj9/9f464a8bf26f44bd6c85710fe7e4a29f/Quantum_Computing_and_Blockchain_v10.3_15April2026.pdf?utm_source=chatgpt.com)
+[Quantum Computing and Blockchain Position Paper (PDF)](https://assets.ctfassets.net/sygt3q11s4a9/6EjYavuGdtJDYCqaJrASj9/9f464a8bf26f44bd6c85710fe7e4a29f/Quantum_Computing_and_Blockchain_v10.3_15April2026.pdf)
 
 This is the only deployed product referenced anywhere in that section.
 
@@ -58,7 +58,7 @@ A zero-knowledge proof of knowledge of the seed allows a user to prove wallet ow
 This is the construction formalized in our Financial Cryptography 2026 paper.
 
 **Related walkthrough:**
-[Post-Quantum Readiness for Blockchain Today](https://x.com/SoundnessLabs/status/1900204978151315695?utm_source=chatgpt.com)
+[Post-Quantum Readiness for Blockchain Today](https://x.com/SoundnessLabs/status/1900204978151315695)
 
 ## The Property Scorecard
 
@@ -116,7 +116,7 @@ Results from that pipeline:
 
 The codebase is open source:
 
-[pqchain GitHub Repository](https://github.com/SoundnessLabs/pqchain?utm_source=chatgpt.com)
+[pqchain GitHub Repository](https://github.com/SoundnessLabs/pqchain)
 
 While workable for client-side generation, 5.4 MB proofs were too heavy for scalable verification infrastructure.
 
@@ -233,7 +233,7 @@ The seed never leaves the device.
 The entire proving flow is client-side.
 
 **Interactive explainer:**
-[PQ Stack Interactive Demo](https://pqstack.soundness.xyz/?utm_source=chatgpt.com)
+[PQ Stack Interactive Demo](https://pqstack.soundness.xyz/)
 
 ![](/images/blog/coinbases-quantum-report-and-the-only-pq-strategy-already-deployed-at-soundness/qCFACZln0xFDQ79a7N75od1SIg.png)
 
