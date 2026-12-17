@@ -1,9 +1,18 @@
+# Jekyll build output & caches
 _site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
 
 # Ruby/Bundler
 .bundle/
 vendor/
 
-# Backups
+# Node
+node_modules/
+
+# OS & local files
+.DS_Store
+**/.DS_Store
 backup_*/
 .env
